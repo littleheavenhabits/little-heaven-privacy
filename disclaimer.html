@@ -12,21 +12,35 @@ main,nav,footer{max-width:45rem;padding:1rem clamp(1rem,4vw,2rem);margin:auto}
 nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.7rem}
 nav{border-bottom:1px solid #b9c9b8}
 a{color:#235e4a;text-underline-offset:.2em}
-a:focus-visible{outline:3px solid #9b5019;outline-offset:4px}
-h1,h2{font-family:Georgia,serif;line-height:1.2;color:#234c38}
+a:focus-visible,summary:focus-visible{outline:3px solid #9b5019;outline-offset:4px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2;color:#234c38}
 h1{font-size:clamp(2rem,6vw,3rem);margin:.6em 0 .25em}
 h2{font-size:1.55rem;margin:1.6em 0 .5em}
+h3{font-size:1.25rem;margin:1.3em 0 .4em}
 p{margin:.65em 0}
+section,details{scroll-margin-top:1rem}
+.lang-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .75rem;padding:.65rem .9rem;background:#f4f7ef;border:1px solid #c9d7c8;border-radius:.5rem;font-size:.95rem;margin:.8rem 0 1.2rem}
+details{border:1px solid #c9d7c8;border-radius:.5rem;background:#fafcf7;margin:1rem 0;padding:.2rem 1rem}
+details[open]{padding-bottom:1rem}
+summary{cursor:pointer;font-family:Georgia,serif;font-weight:700;font-size:1.12rem;color:#234c38;padding:.75rem 0;list-style-position:outside}
+.lang-note{font-size:.95rem;color:#415648;font-style:italic}
 footer{border-top:1px solid #b9c9b8;font-size:.95rem;margin-bottom:2em}
-@media print{body{background:white;color:black}nav,footer{display:none}h2{break-after:avoid}}
+@media print{body{background:white;color:black}nav,footer,.lang-bar{display:none}h2,h3{break-after:avoid}}
 </style>
 </head>
 <body>
-<nav aria-label="Little Heaven"><a href="https://littleheavenhabits.github.io/little-heaven/"><strong>Little Heaven Habits</strong></a><a href="index.html">Privacy Policy</a></nav>
+<nav aria-label="Little Heaven"><a href="https://littleheavenhabits.github.io/little-heaven/"><strong>Little Heaven Habits</strong></a><a href="index.html">Privacy Policy</a><a href="#translations">Languages</a></nav>
 <main id="top">
 <p><a href="https://littleheavenhabits.github.io/little-heaven/">Little Heaven app page</a> · <a href="index.html">Privacy Policy</a></p>
+<div class="lang-bar" role="navigation" aria-label="Language versions">
+<strong>Languages:</strong>
+<span>English (official)</span> ·
+<a href="#lang-fr">Français</a> ·
+<a href="#lang-ro">Română</a> ·
+<a href="#lang-nl">Nederlands</a>
+</div>
 <h1>Safety &amp; Disclaimer</h1>
-<p>Last updated <time datetime="2026-12-24">24 December 2026</time></p>
+<p>Last updated <time datetime="2026-12-25">25 December 2026</time></p>
 <p>Little Heaven is a personal tool for everyday habits, reflection and learning. It cannot replace professional advice or guarantee a particular result.</p>
 
 <h2>Health and safety</h2>
@@ -44,7 +58,101 @@ footer{border-top:1px solid #b9c9b8;font-size:.95rem;margin-bottom:2em}
 <h2>Availability and liability</h2>
 <p>Little Heaven is provided as available. It may contain errors or become unavailable.</p>
 <p>To the fullest extent permitted by applicable law, the publisher excludes all liability for any losses or damages arising from use of the app or its unavailability. Nothing in this disclaimer excludes or limits any liability that cannot lawfully be excluded or limited, or affects your mandatory legal rights.</p>
+
+<section id="language">
+<h2>Official language</h2>
+<p>English is the official and governing language of this Safety &amp; Disclaimer notice and Little Heaven’s legal notices. Translations into French, Romanian and Dutch are provided below for convenience only; in the event of any discrepancy, the English version above prevails.</p>
+</section>
+
+<section id="translations" aria-label="Translations">
+<h2>Translations</h2>
+<p class="lang-note">Select a language below to expand a translation of this Safety &amp; Disclaimer notice. In case of any discrepancy, the official English version above prevails.</p>
+
+<details id="lang-fr" lang="fr">
+<summary>Français — Sécurité &amp; avertissement</summary>
+<p class="lang-note">Traduction fournie par commodité uniquement. L’anglais est la langue officielle de référence ; en cas de divergence, la version anglaise ci-dessus prévaut.</p>
+<p>Dernière mise à jour : <time datetime="2026-12-25">25 décembre 2026</time></p>
+<p>Little Heaven est un outil personnel dédié aux habitudes quotidiennes, à la réflexion et à l’apprentissage. Il ne peut remplacer un avis professionnel ni garantir un résultat particulier.</p>
+
+<h3>Santé et sécurité</h3>
+<p>N’utilisez pas Little Heaven pour diagnostiquer, surveiller, traiter, guérir ou prévenir une affection médicale. Ne vous y fiez pas en cas d’urgence ou de soins urgents. Consultez un professionnel de santé qualifié pour toute question de santé. Ne modifiez jamais l’alimentation, un traitement ou un médicament, et ne retardez jamais une consultation sur la base de cette application.</p>
+
+<h3>Courbes de croissance</h3>
+<p>Utilisez uniquement des noms, dates et mesures fictifs dans La science de la croissance. N’utilisez jamais ces courbes pour évaluer une personne réelle ou prendre des décisions concernant sa prise en charge. Un percentile compare une valeur à un groupe de référence ; il ne peut établir l’état de santé et le 50e percentile n’est pas un objectif.</p>
+<p>Little Heaven calcule et affiche les résultats de manière indépendante à partir de données issues des tables de référence de l’OMS (WHO) et du CDC. Les tables hors ligne peuvent être obsolètes et ne se mettent pas à jour automatiquement. Les données et les calculs peuvent être erronés. Aucune garantie d’exactitude n’est fournie.</p>
+<p>Des documents de référence gratuits sont disponibles auprès de <a href="https://www.who.int/publications/i/item/924154693x" target="_blank" rel="noopener noreferrer">WHO (2006)</a>, <a href="https://www.who.int/publications/i/item/9789241547185" target="_blank" rel="noopener noreferrer">WHO (2007)</a> et <a href="https://www.cdc.gov/growthcharts/cdc-growth-charts.htm" target="_blank" rel="noopener noreferrer">CDC</a>. Tous les liens s’ouvrent dans un nouvel onglet.</p>
+<p>L’utilisation de ces documents et liens n’implique aucune approbation de Little Heaven par l’OMS (WHO), le CDC, le Département américain de la Santé et des Services sociaux ni le gouvernement des États-Unis.</p>
+
+<h3>Rappels et sauvegardes</h3>
+<p>Les rappels peuvent être retardés ou manqués. Conservez une trace séparée de vos informations importantes. Protégez vos fichiers exportés, vérifiez le destinataire et assurez-vous que vos sauvegardes s’ouvrent correctement. L’ouverture d’un écran de partage ne confirme pas la livraison.</p>
+
+<h3>Disponibilité et responsabilité</h3>
+<p>Little Heaven est fourni tel que disponible. L’application peut contenir des erreurs ou devenir indisponible.</p>
+<p>Dans toute la mesure permise par la loi applicable, l’éditeur décline toute responsabilité pour toute perte ou tout dommage résultant de l’utilisation de l’application ou de son indisponibilité. Rien dans cet avertissement n’exclut ou ne limite une responsabilité qui ne peut être légalement exclue ou limitée, ni n’affecte vos droits légaux impératifs.</p>
+<p><a href="#top">Retour en haut</a></p>
+</details>
+
+<details id="lang-ro" lang="ro">
+<summary>Română — Siguranță &amp; declinarea responsabilității</summary>
+<p class="lang-note">Traducere oferită doar pentru comoditate. Engleza este limba oficială și de referință; în caz de neconcordanță, versiunea în limba engleză de mai sus prevalează.</p>
+<p>Ultima actualizare: <time datetime="2026-12-25">25 decembrie 2026</time></p>
+<p>Little Heaven este un instrument personal pentru obiceiuri zilnice, reflecție și învățare. Nu poate înlocui sfatul profesional și nu poate garanta un anumit rezultat.</p>
+
+<h3>Sănătate și siguranță</h3>
+<p>Nu folosi Little Heaven pentru a diagnostica, monitoriza, trata, vindeca sau preveni o afecțiune medicală. Nu te baza pe aplicație în situații de urgență sau pentru îngrijiri critice. Adresează-te unui profesionist calificat în domeniul sănătății pentru orice problemă de sănătate. Nu modifica niciodată alimentația, medicația sau tratamentul și nu amâna solicitarea îngrijirilor medicale pe baza aplicației.</p>
+
+<h3>Grafice de creștere</h3>
+<p>Folosește doar nume, date și măsurători fictive în Știința creșterii. Nu utiliza niciodată aceste grafice pentru a evalua o persoană reală sau pentru a lua decizii privind îngrijirea acesteia. O percentilă compară o valoare cu un grup de referință; nu poate stabili starea de sănătate, iar percentila 50 nu reprezintă un obiectiv.</p>
+<p>Little Heaven calculează și afișează rezultatele independent, folosind date derivate din tabelele de referință OMS (WHO) și CDC. Tabelele offline pot fi depășite și nu se actualizează automat. Datele și calculele pot fi greșite. Nu există nicio garanție de acuratețe.</p>
+<p>Materiale de referință gratuite sunt disponibile de la <a href="https://www.who.int/publications/i/item/924154693x" target="_blank" rel="noopener noreferrer">WHO (2006)</a>, <a href="https://www.who.int/publications/i/item/9789241547185" target="_blank" rel="noopener noreferrer">WHO (2007)</a> și <a href="https://www.cdc.gov/growthcharts/cdc-growth-charts.htm" target="_blank" rel="noopener noreferrer">CDC</a>. Toate linkurile se deschid într-o filă nouă.</p>
+<p>Utilizarea acestor materiale și linkuri nu implică aprobarea Little Heaven de către OMS (WHO), CDC, Departamentul de Sănătate și Servicii Umane al SUA sau Guvernul Statelor Unite.</p>
+
+<h3>Mementouri și copii de rezervă</h3>
+<p>Mementourile pot întârzia sau pot lipsi. Păstrează o evidență separată a informațiilor importante. Protejează fișierele exportate, verifică destinatarul și confirmă că poți deschide copiile de rezervă. Deschiderea unui ecran de partajare nu confirmă livrarea.</p>
+
+<h3>Disponibilitate și răspundere</h3>
+<p>Little Heaven este oferit așa cum este disponibil. Poate conține erori sau poate deveni indisponibil.</p>
+<p>În măsura maximă permisă de legea aplicabilă, editorul exclude orice răspundere pentru pierderi sau daune rezultate din utilizarea aplicației sau din indisponibilitatea acesteia. Nimic din această notă nu exclude și nu limitează o răspundere care nu poate fi exclusă sau limitată în mod legal și nu afectează drepturile tale legale obligatorii.</p>
+<p><a href="#top">Înapoi sus</a></p>
+</details>
+
+<details id="lang-nl" lang="nl">
+<summary>Nederlands — Veiligheid &amp; disclaimer</summary>
+<p class="lang-note">Vertaling uitsluitend voor het gemak aangeboden. Engels is de officiële en leidende taal; bij enig verschil prevaleert de Engelse versie hierboven.</p>
+<p>Laatst bijgewerkt op <time datetime="2026-12-25">25 december 2026</time></p>
+<p>Little Heaven is een persoonlijk hulpmiddel voor dagelijkse gewoonten, reflectie en leren. Het vervangt geen professioneel advies en garandeert geen bepaald resultaat.</p>
+
+<h3>Gezondheid en veiligheid</h3>
+<p>Gebruik Little Heaven niet om een medische aandoening te diagnosticeren, te volgen, te behandelen, te genezen of te voorkomen. Vertrouw er niet op bij noodgevallen of spoedeisende zorg. Raadpleeg een gekwalificeerde zorgverlener bij gezondheidsvragen. Pas nooit voeding, medicatie of behandeling aan en stel zorg nooit uit op basis van deze app.</p>
+
+<h3>Groeicurven</h3>
+<p>Gebruik uitsluitend fictieve namen, datums en metingen in De wetenschap van groei. Gebruik deze grafieken nooit om een echt persoon te beoordelen of beslissingen over zorg te nemen. Een percentiel vergelijkt een waarde met een referentiegroep; het kan geen gezondheid vaststellen en het 50e percentiel is geen doel.</p>
+<p>Little Heaven berekent en toont resultaten onafhankelijk met gegevens afgeleid uit WHO- en CDC-referentietabellen. De offline tabellen kunnen verouderd zijn en worden niet automatisch bijgewerkt. De gegevens en berekeningen kunnen onjuist zijn. Er wordt geen garantie op juistheid gegeven.</p>
+<p>Gratis referentiemateriaal is beschikbaar via <a href="https://www.who.int/publications/i/item/924154693x" target="_blank" rel="noopener noreferrer">WHO (2006)</a>, <a href="https://www.who.int/publications/i/item/9789241547185" target="_blank" rel="noopener noreferrer">WHO (2007)</a> en <a href="https://www.cdc.gov/growthcharts/cdc-growth-charts.htm" target="_blank" rel="noopener noreferrer">CDC</a>. Alle links openen in een nieuw tabblad.</p>
+<p>Het gebruik van dit materiaal en deze links impliceert geen goedkeuring van Little Heaven door WHO, CDC, het Amerikaanse ministerie van Volksgezondheid (HHS) of de Amerikaanse overheid.</p>
+
+<h3>Herinneringen en back-ups</h3>
+<p>Herinneringen kunnen te laat komen of worden gemist. Bewaar een aparte administratie voor belangrijke informatie. Bescherm geëxporteerde bestanden, controleer de ontvanger en ga na of back-ups kunnen worden geopend. Het openen van een deelscherm bevestigt geen bezorging.</p>
+
+<h3>Beschikbaarheid en aansprakelijkheid</h3>
+<p>Little Heaven wordt geleverd zoals beschikbaar. De app kan fouten bevatten of onbeschikbaar worden.</p>
+<p>Voor zover wettelijk toegestaan sluit de uitgever elke aansprakelijkheid uit voor schade of verlies voortvloeiend uit het gebruik of de onbeschikbaarheid van de app. Niets in deze disclaimer sluit aansprakelijkheid uit of beperkt deze waar dat wettelijk niet mag, noch tast het je dwingende wettelijke rechten aan.</p>
+<p><a href="#top">Terug naar boven</a></p>
+</details>
+</section>
 </main>
-<footer><a href="https://littleheavenhabits.github.io/little-heaven/">About Little Heaven</a><a href="index.html">Privacy Policy</a><a href="#top">Back to top</a></footer>
+<footer><a href="https://littleheavenhabits.github.io/little-heaven/">About Little Heaven</a><a href="index.html">Privacy Policy</a><a href="#translations">Languages</a><a href="#top">Back to top</a></footer>
+<script>
+(function(){
+  function openTarget(){
+    var id = location.hash && location.hash.slice(1);
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') el.open = true;
+  }
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
+})();
+</script>
 </body>
 </html>
