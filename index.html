@@ -12,24 +12,37 @@ main,nav,footer{max-width:45rem;padding:1rem clamp(1rem,4vw,2rem);margin:auto}
 nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.7rem}
 nav{border-bottom:1px solid #b9c9b8}
 a{color:#235e4a;text-underline-offset:.2em}
-a:focus-visible{outline:3px solid #9b5019;outline-offset:4px}
-h1,h2{font-family:Georgia,serif;line-height:1.2;color:#234c38}
+a:focus-visible,summary:focus-visible{outline:3px solid #9b5019;outline-offset:4px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2;color:#234c38}
 h1{font-size:clamp(2rem,6vw,3rem);margin:.6em 0 .25em}
 h2{font-size:1.55rem;margin:1.6em 0 .5em}
+h3{font-size:1.25rem;margin:1.3em 0 .4em}
 p{margin:.65em 0}li{margin:.5em 0}ul{padding-left:1.25em}
-section{scroll-margin-top:1rem}
+section,details{scroll-margin-top:1rem}
 aside{padding:1em;background:#edf3e6;border-left:.3em solid #527b50;margin:1.2em 0}
+.lang-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .75rem;padding:.65rem .9rem;background:#f4f7ef;border:1px solid #c9d7c8;border-radius:.5rem;font-size:.95rem;margin:.8rem 0 1.2rem}
+details{border:1px solid #c9d7c8;border-radius:.5rem;background:#fafcf7;margin:1rem 0;padding:.2rem 1rem}
+details[open]{padding-bottom:1rem}
+summary{cursor:pointer;font-family:Georgia,serif;font-weight:700;font-size:1.12rem;color:#234c38;padding:.75rem 0;list-style-position:outside}
+.lang-note{font-size:.95rem;color:#415648;font-style:italic}
 footer{border-top:1px solid #b9c9b8;font-size:.95rem;margin-bottom:2em}
-@media print{body{background:white;color:black}nav,footer{display:none}h2{break-after:avoid}}
+@media print{body{background:white;color:black}nav,footer,.lang-bar{display:none}h2,h3{break-after:avoid}}
 </style>
 </head>
 <body>
-<nav aria-label="Privacy policy"><a href="disclaimer.html">Safety &amp; Disclaimer</a><a href="https://littleheavenhabits.github.io/little-heaven/">About Little Heaven</a><a href="#contact">Privacy contact</a></nav>
+<nav aria-label="Privacy policy"><a href="disclaimer.html">Safety &amp; Disclaimer</a><a href="https://littleheavenhabits.github.io/little-heaven/">About Little Heaven</a><a href="#contact">Privacy contact</a><a href="#translations">Languages</a></nav>
 <main id="top">
 <p><a href="disclaimer.html">Safety &amp; Disclaimer</a> · <a href="https://littleheavenhabits.github.io/little-heaven/">Little Heaven app page</a></p>
+<div class="lang-bar" role="navigation" aria-label="Language versions">
+<strong>Languages:</strong>
+<span>English (official)</span> ·
+<a href="#lang-fr">Français</a> ·
+<a href="#lang-ro">Română</a> ·
+<a href="#lang-nl">Nederlands</a>
+</div>
 <h1>Privacy Policy</h1>
 <p>Little Heaven Habits for Android · <code>app.littleheaven.habits</code><br>
-Last updated <time datetime="2026-12-24">24 December 2026</time></p>
+Last updated <time datetime="2026-12-25">25 December 2026</time></p>
 <aside><strong>Little Heaven works offline.</strong> It has no accounts, ads, analytics or tracking. We cannot remotely read your entries and we do not sell your data. Data can leave your device when you select to share or export it or if Android back-up is enabled.</aside>
 
 <section id="contact">
@@ -92,7 +105,185 @@ Last updated <time datetime="2026-12-24">24 December 2026</time></p>
 <p>External apps, storage providers and websites handle information under their own privacy policies. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> hosts this notice and logs visitors’ IP addresses for security.</p>
 <p>We will inform you of changes to this policy as required by law.</p>
 </section>
+
+<section id="language">
+<h2>Official language</h2>
+<p>English is the official and governing language of this Privacy Policy and Little Heaven’s legal notices. Translations into French, Romanian and Dutch are provided below for convenience only; in the event of any discrepancy, the English version above prevails.</p>
+</section>
+
+<section id="translations" aria-label="Translations">
+<h2>Translations</h2>
+<p class="lang-note">Select a language below to expand a translation of this Privacy Policy. In case of any discrepancy, the official English version above prevails.</p>
+
+<details id="lang-fr" lang="fr">
+<summary>Français — Politique de confidentialité</summary>
+<p class="lang-note">Traduction fournie par commodité uniquement. L’anglais est la langue officielle de référence ; en cas de divergence, la version anglaise ci-dessus prévaut.</p>
+<p>Little Heaven Habits pour Android · <code>app.littleheaven.habits</code><br>
+Dernière mise à jour : <time datetime="2026-12-25">25 décembre 2026</time></p>
+<aside><strong>Little Heaven fonctionne hors ligne.</strong> L’application ne comporte aucun compte, aucune publicité, aucune analyse ni aucun suivi. Nous ne pouvons pas lire vos entrées à distance et nous ne vendons pas vos données. Les données ne peuvent quitter votre appareil que lorsque vous choisissez de les partager ou de les exporter, ou si la sauvegarde Android est activée.</aside>
+
+<h3>Qui contacter</h3>
+<p>L’éditeur de Little Heaven Habits est le responsable du traitement pour toute correspondance relative à l’application. Les coordonnées de l’éditeur figurent sur la <a href="https://play.google.com/store/apps/details?id=app.littleheaven.habits">fiche officielle Google Play</a>.</p>
+<p>Pour toute demande relative à la confidentialité afin de satisfaire à nos obligations légales, écrivez à <a href="mailto:little.heaven.habits@gmail.com">little.heaven.habits@gmail.com</a>. Vous pouvez utiliser l’application sans nous contacter.</p>
+
+<h3>Ce que l’application enregistre sur votre appareil</h3>
+<p>Little Heaven utilise le stockage privé d’Android pour les fonctionnalités que vous choisissez. Elle peut stocker les noms d’habitudes, notes, objectifs, planifications, historiques, rappels, préférences et progrès. Selon les outils utilisés, elle peut aussi enregistrer des réflexions, expériences, notes de repas, listes, notes relationnelles, livres importés, progrès de lecture, entrées de dictionnaire, historique d’apprentissage, données fictives pour La science de la croissance et une trace locale de la version d’avertissement acceptée.</p>
+<p>Little Heaven est destiné aux adolescents et aux adultes et ne s’adresse pas aux enfants de moins de 13 ans.</p>
+
+<h3>Rappels et widgets</h3>
+<p>Avec l’autorisation de notification, l’application peut afficher des rappels locaux et des encouragements. Android peut relancer les tâches planifiées après un redémarrage. Toute personne pouvant voir vos notifications ou votre widget d’écran d’accueil peut consulter les informations liées à vos habitudes. Vous pouvez ajuster la visibilité des notifications dans les paramètres Android et supprimer le widget.</p>
+
+<h3>Partage et importation</h3>
+<p>Vous choisissez quand partager. Little Heaven transmet le texte ou les fichiers à l’application tierce que vous sélectionnez. Cette application peut conserver, synchroniser ou transférer une copie. Vérifiez le contenu et le destinataire avant l’envoi.</p>
+<ul>
+<li><strong>Exportation.</strong> Les habitudes partagées peuvent inclure le nom actuel, les notes, la planification, l’objectif, l’unité et l’historique daté des sept derniers jours ou l’ensemble de l’historique disponible. Les encouragements peuvent inclure un nom d’habitude. Les exports CSV peuvent inclure des noms de personnages, des dates et des points de données. Ne partagez que des informations fictives. Ne partagez aucune information sensible.</li>
+<li><strong>Importations.</strong> L’application peut lire les fichiers que vous sélectionnez, le texte que vous partagez vers elle et le texte du presse-papiers lorsque vous appuyez sur Coller. Elle peut enregistrer ou fusionner les informations importées avec les données existantes.</li>
+</ul>
+
+<h3>Sauvegardes et transferts d’appareil</h3>
+<p><strong>Fichiers enregistrés.</strong> Le sélecteur de fichiers Android vous permet de choisir le stockage local ou un fournisseur de stockage, y compris un service cloud. Le CSV des habitudes inclut les détails et l’historique des habitudes. Le fichier JSON peut également inclure les préférences, réflexions, historique de mathématiques, profils de personnages et mesures, entrées de dictionnaire, listes, notes relationnelles, expériences et entrées du journal alimentaire. Les fichiers ZIP sont compressés sans protection par mot de passe.</p>
+<p><strong>Sauvegardes par e-mail.</strong> Nous recommandons de vous envoyer les sauvegardes à vous-même. Little Heaven transmet un CSV compressé des habitudes à l’application de messagerie ou de partage choisie. Vous décidez quoi en faire. Le corps du message peut inclure des noms d’habitudes, notes, catégories et totaux lisibles pour les habitudes actives et archivées. L’option e-mail du rappel de sauvegarde inclut automatiquement ce résumé. N’envoyez jamais de sauvegarde au support.</p>
+<p><strong>Sauvegarde Android.</strong> Selon vos réglages, Android peut sauvegarder les bases de données et préférences de l’application sur votre compte cloud ou les transférer vers un autre appareil. Cela peut inclure l’historique des habitudes et les profils de personnages. Vous pouvez gérer les sauvegardes système dans les paramètres Android.</p>
+
+<h3>Retours et demandes relatives à la confidentialité</h3>
+<aside><strong>N’envoyez aucune donnée personnelle dans vos messages de retour, captures d’écran ou pièces jointes.</strong> Ne joignez jamais de sauvegarde.</aside>
+<p>Suggestions &amp; signaler un bug prépare un e-mail contenant votre message, les versions de l’application et d’Android, le modèle de l’appareil et le nom de l’écran. Si vous souhaitez joindre une capture d’écran, vous la créez vous-même dans l’application. Vérifiez toutes les informations et supprimez toute donnée personnelle avant l’envoi.</p>
+<p>Votre service de messagerie peut ajouter votre adresse et votre nom d’affichage. Pour les demandes de confidentialité, fournissez uniquement les informations nécessaires à leur traitement.</p>
+<p>Nous nous appuyons sur notre intérêt légitime à maintenir et améliorer Little Heaven pour examiner les retours. Nous traitons les demandes de confidentialité pour respecter nos obligations légales.</p>
+<p>Google fournit notre boîte Gmail et traite la correspondance. Google peut traiter des données en dehors de l’Espace économique européen, y compris aux États-Unis. Ses <a href="https://policies.google.com/privacy/frameworks?hl=fr">informations sur les transferts de données</a> expliquent quand elle utilise des décisions d’adéquation, y compris le cadre de protection des données UE–États-Unis, ou des clauses contractuelles types et comment en obtenir une copie.</p>
+
+<h3>Conservation et suppression</h3>
+<p><strong>Sur votre appareil.</strong> Supprimez les enregistrements individuellement lorsque c’est disponible ou effacez le stockage de l’application dans les paramètres Android pour supprimer les données locales. L’archivage conserve l’historique. Android peut proposer de conserver les données lors de la désinstallation. Les exports temporaires et captures d’écran peuvent rester dans le cache jusqu’à leur suppression ou remplacement. Supprimez séparément les fichiers externes, messages et sauvegardes. La restauration d’une sauvegarde peut rétablir d’anciens enregistrements.</p>
+<p><strong>Dans notre boîte de réception.</strong> Nous supprimons les e-mails de retour, réponses et pièces jointes après examen. Nous supprimons dès que possible toute donnée personnelle inutile. Nous pouvons conserver des notes techniques anonymes. Les messages supprimés peuvent rester dans la corbeille Gmail jusqu’à 30 jours.</p>
+<p>Nous supprimons la correspondance relative à la confidentialité une fois la demande résolue et ne conservons les enregistrements légalement requis que pendant la durée obligatoire.</p>
+
+<h3>Vos droits en matière de confidentialité</h3>
+<p>Pour les données personnelles que nous détenons, vous pouvez demander l’accès, la rectification, la suppression, la limitation ou la portabilité lorsque cela s’applique. Vous pouvez introduire une réclamation auprès d’une autorité de protection des données.</p>
+<aside><strong>Droit d’opposition.</strong> Pour des raisons tenant à votre situation particulière, vous pouvez vous opposer à tout moment à l’utilisation de vos données personnelles pour examiner des retours ou améliorer l’application.</aside>
+
+<h3>Services externes</h3>
+<p>Les applications tierces, fournisseurs de stockage et sites web traitent les informations selon leurs propres politiques de confidentialité. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> héberge cette notice et journalise les adresses IP des visiteurs pour des raisons de sécurité.</p>
+<p>Nous vous informerons des modifications apportées à cette politique conformément à la loi.</p>
+<p><a href="#top">Retour en haut</a></p>
+</details>
+
+<details id="lang-ro" lang="ro">
+<summary>Română — Politică de confidențialitate</summary>
+<p class="lang-note">Traducere oferită doar pentru comoditate. Engleza este limba oficială și de referință; în caz de neconcordanță, versiunea în limba engleză de mai sus prevalează.</p>
+<p>Little Heaven Habits pentru Android · <code>app.littleheaven.habits</code><br>
+Ultima actualizare: <time datetime="2026-12-25">25 decembrie 2026</time></p>
+<aside><strong>Little Heaven funcționează offline.</strong> Nu are conturi, reclame, analiză de date sau urmărire. Nu putem citi înregistrările tale de la distanță și nu îți vindem datele. Datele pot părăsi dispozitivul doar atunci când alegi să le partajezi sau să le exporți ori dacă este activat backup-ul Android.</aside>
+
+<h3>Cine poate fi contactat</h3>
+<p>Editorul Little Heaven Habits este operatorul de date pentru corespondența legată de aplicație. Datele editorului sunt disponibile în <a href="https://play.google.com/store/apps/details?id=app.littleheaven.habits">listarea oficială Google Play</a>.</p>
+<p>Pentru procesarea solicitărilor de confidențialitate în vederea respectării obligațiilor legale, scrie la <a href="mailto:little.heaven.habits@gmail.com">little.heaven.habits@gmail.com</a>. Poți folosi aplicația fără a ne contacta.</p>
+
+<h3>Ce stochează aplicația pe dispozitivul tău</h3>
+<p>Little Heaven folosește stocarea privată Android pentru funcțiile pe care le alegi. Poate stoca nume de obiceiuri, notițe, obiective, programe, istoric, mementouri, preferințe și progres. În funcție de instrumentele folosite, poate stoca și reflecții, experimente, însemnări despre mese, liste, notițe despre relații, cărți importate, progres de lectură, intrări de dicționar, istoric de învățare, date fictive pentru Știința creșterii și o înregistrare locală a versiunii de notificare pe care ai acceptat-o.</p>
+<p>Little Heaven este destinat adolescenților și adulților și nu se adresează copiilor sub 13 ani.</p>
+
+<h3>Mementouri și widget-uri</h3>
+<p>Cu permisiunea de notificări, aplicația poate afișa mementouri locale și încurajări. Android poate reporni sarcinile programate după repornirea telefonului. Oricine poate vedea notificările sau widget-ul de pe ecranul principal poate vedea informații despre obiceiuri. Poți ajusta vizibilitatea notificărilor din Setările Android și poți elimina widget-ul.</p>
+
+<h3>Partajare și import</h3>
+<p>Tu alegi când partajezi. Little Heaven transmite text sau fișiere către aplicația terță selectată de tine. Acea aplicație poate păstra, sincroniza sau redirecționa o copie. Verifică conținutul și destinatarul înainte de trimitere.</p>
+<ul>
+<li><strong>Export.</strong> Obiceiurile partajate pot include numele curent, notițele, programul, obiectivul, unitatea și istoricul datat pentru ultimele șapte zile sau tot istoricul disponibil. Încurajările pot include numele unui obicei. Exporturile CSV pot include nume de personaje, date și puncte de date. Partajează doar informații fictive. Nu partaja informații sensibile.</li>
+<li><strong>Importuri.</strong> Aplicația poate citi fișierele pe care le selectezi, textul partajat către ea și textul din clipboard atunci când apeși Lipește. Poate salva sau îmbina informațiile importate cu înregistrările existente.</li>
+</ul>
+
+<h3>Copii de rezervă și transferuri de dispozitiv</h3>
+<p><strong>Fișiere salvate de tine.</strong> Selectorul de fișiere Android îți permite să alegi stocarea locală sau un furnizor de stocare, inclusiv un serviciu cloud. Fișierul CSV pentru obiceiuri include detaliile și istoricul acestora. Fișierul JSON poate include și preferințe, reflecții, istoric la matematică, profiluri de personaje și puncte de date, intrări de dicționar, liste, însemnări despre relații, experimente și intrări din jurnalul alimentar. Fișierele ZIP sunt comprimate fără protecție cu parolă.</p>
+<p><strong>Copii de rezervă prin e-mail.</strong> Recomandăm să îți trimiți copiile de rezervă ție însuți. Little Heaven transmite un CSV arhivat ZIP către aplicația de e-mail sau partajare aleasă. Tu decizi ce faci cu el acolo. Corpul mesajului poate include nume de obiceiuri, notițe, categorii și totaluri lizibile pentru obiceiurile active și arhivate. Opțiunea de e-mail din mementoul de backup include automat acest rezumat. Nu trimite niciodată o copie de rezervă către suport.</p>
+<p><strong>Backup Android.</strong> În funcție de setările tale, Android poate face backup bazelor de date și preferințelor aplicației în contul tău cloud sau le poate transfera pe alt dispozitiv. Aceasta poate include istoricul obiceiurilor și profilurile de personaje. Poți gestiona copiile de sistem în Setările Android.</p>
+
+<h3>Feedback și solicitări de confidențialitate</h3>
+<aside><strong>Nu trimite date personale în mesajele de feedback, capturi de ecran sau atașamente.</strong> Nu atașa niciodată copii de rezervă.</aside>
+<p>Sugestii și raportare erori pregătește un e-mail cu mesajul tău, versiunile aplicației și Android, modelul dispozitivului și numele ecranului. Dacă dorești să incluzi o captură de ecran, o creezi tu în aplicație. Verifică toate informațiile și elimină orice dată personală înainte de trimitere.</p>
+<p>Serviciul tău de e-mail poate adăuga adresa și numele tău afișat. Pentru solicitările de confidențialitate, oferă doar informațiile necesare soluționării cererii.</p>
+<p>Ne bazăm pe interesul nostru legitim de a menține și îmbunătăți Little Heaven pentru a analiza feedback-ul. Procesăm solicitările de confidențialitate pentru a ne îndeplini obligațiile legale.</p>
+<p>Google furnizează căsuța noastră Gmail și procesează corespondența. Google poate prelucra date în afara Spațiului Economic European, inclusiv în Statele Unite. Pagina sa cu <a href="https://policies.google.com/privacy/frameworks?hl=ro">informații despre transferurile de date</a> explică atunci când utilizează decizii de adecvare, inclusiv Cadrul UE–SUA privind confidențialitatea datelor, sau clauze contractuale standard și cum poți obține o copie a acestora.</p>
+
+<h3>Păstrare și ștergere</h3>
+<p><strong>Pe dispozitivul tău.</strong> Șterge înregistrările individuale acolo unde este disponibil sau șterge stocarea aplicației din Setările Android pentru a elimina datele locale. Arhivarea păstrează istoricul. Android poate oferi opțiunea de a păstra datele la dezinstalare. Exporturile temporare și capturile de ecran pot rămâne în cache până la curățare sau înlocuire. Șterge separat fișierele externe, mesajele și copiile de rezervă. Restaurarea unei copii de rezervă poate readuce înregistrările.</p>
+<p><strong>În căsuța noastră de e-mail.</strong> Ștergem e-mailurile de feedback, răspunsurile și atașamentele după analiză. Eliminăm datele personale inutile cât mai curând posibil. Putem păstra note tehnice anonime. Mesajele șterse pot rămâne în Coșul de gunoi Gmail până la 30 de zile.</p>
+<p>Ștergem corespondența privind confidențialitatea după soluționarea solicitării și păstrăm eventualele evidențe cerute de lege doar pe durata obligatorie.</p>
+
+<h3>Drepturile tale de confidențialitate</h3>
+<p>Pentru datele personale pe care le deținem, poți solicita accesul, rectificarea, ștergerea, restricționarea sau portabilitatea, unde este aplicabil. Poți depune o plângere la o autoritate de protecție a datelor.</p>
+<aside><strong>Dreptul la opoziție.</strong> Din motive legate de situația ta particulară, te poți opune oricând utilizării datelor tale personale pentru analizarea feedback-ului sau îmbunătățirea aplicației.</aside>
+
+<h3>Servicii externe</h3>
+<p>Aplicațiile externe, furnizorii de stocare și site-urile web gestionează informațiile conform propriilor politici de confidențialitate. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> găzduiește această notificare și înregistrează adresele IP ale vizitatorilor din motive de securitate.</p>
+<p>Te vom informa cu privire la modificările acestei politici conform cerințelor legale.</p>
+<p><a href="#top">Înapoi sus</a></p>
+</details>
+
+<details id="lang-nl" lang="nl">
+<summary>Nederlands — Privacybeleid</summary>
+<p class="lang-note">Vertaling uitsluitend voor het gemak aangeboden. Engels is de officiële en leidende taal; bij enig verschil prevaleert de Engelse versie hierboven.</p>
+<p>Little Heaven Habits voor Android · <code>app.littleheaven.habits</code><br>
+Laatst bijgewerkt op <time datetime="2026-12-25">25 december 2026</time></p>
+<aside><strong>Little Heaven werkt offline.</strong> Er zijn geen accounts, advertenties, analyses of tracking. Wij kunnen je gegevens niet op afstand lezen en verkopen je gegevens niet. Gegevens verlaten je apparaat alleen wanneer jij ervoor kiest ze te delen of te exporteren, of als Android-back-up is ingeschakeld.</aside>
+
+<h3>Contact</h3>
+<p>De uitgever van Little Heaven Habits is de verwerkingsverantwoordelijke voor correspondentie over de app. De gegevens van de uitgever staan op de <a href="https://play.google.com/store/apps/details?id=app.littleheaven.habits">officiële Google Play-pagina</a>.</p>
+<p>Voor privacyverzoeken om aan wettelijke verplichtingen te voldoen kun je mailen naar <a href="mailto:little.heaven.habits@gmail.com">little.heaven.habits@gmail.com</a>. Je kunt de app gebruiken zonder contact met ons op te nemen.</p>
+
+<h3>Wat de app op je apparaat opslaat</h3>
+<p>Little Heaven gebruikt privéopslag op Android voor de functies die jij kiest. De app kan gewoontenamen, notities, doelen, schema’s, geschiedenis, herinneringen, voorkeuren en voortgang opslaan. Afhankelijk van de tools die je gebruikt, kan de app ook reflecties, experimenten, maaltijdnotities, lijsten, relatienotities, geïmporteerde boeken, leesvoortgang, woordenboekitems, leergeschiedenis, fictieve gegevens voor De wetenschap van groei en een lokale registratie van de door jou geaccepteerde meldingsversie opslaan.</p>
+<p>Little Heaven is bedoeld voor tieners en volwassenen en is niet gericht op kinderen onder de 13 jaar.</p>
+
+<h3>Herinneringen en widgets</h3>
+<p>Met meldingstoestemming kan de app lokale herinneringen en aanmoedigingen tonen. Android kan geplande taken opnieuw starten na een herstart. Iedereen die je meldingen of startschermwidget kan zien, kan informatie over gewoonten zien. Je kunt de zichtbaarheid van meldingen aanpassen in de Android-instellingen en de widget verwijderen.</p>
+
+<h3>Delen en importeren</h3>
+<p>Jij kiest wanneer je deelt. Little Heaven geeft tekst of bestanden door aan de externe app die jij selecteert. Die app kan een kopie bewaren, synchroniseren of doorsturen. Controleer inhoud en ontvanger vóór verzending.</p>
+<ul>
+<li><strong>Exporteren.</strong> Gedeelde gewoonten kunnen de huidige naam, notities, het schema, het doel, de eenheid en de gedateerde geschiedenis van de laatste zeven dagen of alle beschikbare geschiedenis bevatten. Aanmoedigingen kunnen een gewoontenaam bevatten. CSV-exports kunnen personagenamen, datums en meetpunten bevatten. Deel uitsluitend fictieve gegevens. Deel geen gevoelige informatie.</li>
+<li><strong>Importeren.</strong> De app kan bestanden lezen die jij kiest, tekst die je naar de app deelt en klembordtekst wanneer je op Plakken tikt. Geïmporteerde gegevens kunnen worden opgeslagen of samengevoegd met bestaande gegevens.</li>
+</ul>
+
+<h3>Back-ups en apparaatoverdracht</h3>
+<p><strong>Bestanden die je opslaat.</strong> Via de bestandskiezer van Android kies je lokale opslag of een opslagprovider, inclusief een clouddienst. Gewoonte-CSV bevat gewoontedetails en geschiedenis. JSON kan ook voorkeuren, reflecties, rekengeschiedenis, personageprofielen en meetpunten, woordenboekitems, lijsten, relatiegegevens, experimenten en voedingsdagboekitems bevatten. ZIP-bestanden worden gecomprimeerd zonder wachtwoordbeveiliging.</p>
+<p><strong>E-mailback-ups.</strong> We raden aan back-ups naar jezelf te mailen. Little Heaven geeft een gezipte gewoonte-CSV door aan de door jou gekozen e-mail- of deel-app. Jij beslist wat je er daar mee doet. De berichttekst kan leesbare gewoontenamen, notities, categorieën en totalen bevatten voor actieve en gearchiveerde gewoonten. De e-mailoptie in de back-upherinnering voegt deze samenvatting automatisch toe. Stuur nooit een back-up naar ondersteuning.</p>
+<p><strong>Android-back-up.</strong> Afhankelijk van je instellingen kan Android app-databases en voorkeuren back-uppen naar je cloudaccount of overzetten naar een ander apparaat. Dit kan gewoontegeschiedenis en personageprofielen omvatten. Je kunt systeemback-ups beheren in de Android-instellingen.</p>
+
+<h3>Feedback en privacyverzoeken</h3>
+<aside><strong>Stuur geen persoonsgegevens in feedbackberichten, schermafbeeldingen of bijlagen.</strong> Voeg nooit back-ups bij.</aside>
+<p>Suggesties &amp; foutmelding bereidt een e-mail voor met je bericht, app- en Android-versies, apparaatmodel en schermnaam. Als je een schermafbeelding wilt meesturen, maak je die zelf in de app. Controleer alle gegevens en verwijder eventuele persoonsgegevens vóór verzending.</p>
+<p>Je e-maildienst kan je adres en weergavenaam toevoegen. Verstrek voor privacyverzoeken alleen de informatie die nodig is om je verzoek af te handelen.</p>
+<p>Wij baseren ons op ons gerechtvaardigd belang om Little Heaven te onderhouden en verbeteren bij het onderzoeken van feedback. Wij verwerken privacyverzoeken om aan onze wettelijke verplichtingen te voldoen.</p>
+<p>Google levert onze Gmail-mailbox en verwerkt correspondentie. Google kan gegevens buiten de Europese Economische Ruimte verwerken, onder meer in de Verenigde Staten. De <a href="https://policies.google.com/privacy/frameworks?hl=nl">informatie over gegevensdoorgifte</a> van Google legt uit wanneer adequaatheidsbesluiten, waaronder het EU-VS Data Privacy Framework, of standaardcontractbepalingen worden gebruikt en hoe een kopie daarvan kan worden verkregen.</p>
+
+<h3>Bewaren en verwijderen</h3>
+<p><strong>Op je apparaat.</strong> Verwijder afzonderlijke items waar beschikbaar of wis de app-opslag in de Android-instellingen om lokale app-gegevens te verwijderen. Archiveren behoudt de geschiedenis. Android kan aanbieden gegevens te bewaren bij verwijderen van de app. Tijdelijke exports en schermafbeeldingen kunnen in de cache blijven tot ze worden gewist of vervangen. Verwijder externe bestanden, berichten en back-ups afzonderlijk. Het herstellen van een back-up kan gegevens terugzetten.</p>
+<p><strong>In onze mailbox.</strong> We verwijderen feedback-e-mails, antwoorden en bijlagen na beoordeling. Onnodige persoonsgegevens verwijderen we zo spoedig mogelijk. Anonieme technische notities kunnen we bewaren. Verwijderde berichten kunnen tot 30 dagen in de Gmail-prullenbak blijven.</p>
+<p>We verwijderen privacycorrespondentie zodra het verzoek is afgehandeld en bewaren eventuele wettelijk vereiste gegevens niet langer dan verplicht.</p>
+
+<h3>Jouw privacyrechten</h3>
+<p>Voor persoonsgegevens die wij bewaren kun je, waar van toepassing, verzoeken om inzage, correctie, verwijdering, beperking of overdraagbaarheid. Je kunt een klacht indienen bij een toezichthoudende autoriteit voor gegevensbescherming.</p>
+<aside><strong>Recht van bezwaar.</strong> Om redenen die verband houden met jouw specifieke situatie kun je te allen tijde bezwaar maken tegen het gebruik van je persoonsgegevens om feedback te onderzoeken of de app te verbeteren.</aside>
+
+<h3>Externe diensten</h3>
+<p>Externe apps, opslagproviders en websites verwerken gegevens onder hun eigen privacybeleid. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> host deze kennisgeving en logt IP-adressen van bezoekers voor beveiligingsdoeleinden.</p>
+<p>Wij informeren je over wijzigingen in dit beleid zoals wettelijk vereist.</p>
+<p><a href="#top">Terug naar boven</a></p>
+</details>
+</section>
 </main>
-<footer><a href="https://littleheavenhabits.github.io/little-heaven/">About Little Heaven</a><a href="#contact">Privacy contact</a><a href="disclaimer.html">Safety &amp; Disclaimer</a><a href="#top">Back to top</a></footer>
+<footer><a href="https://littleheavenhabits.github.io/little-heaven/">About Little Heaven</a><a href="#contact">Privacy contact</a><a href="disclaimer.html">Safety &amp; Disclaimer</a><a href="#translations">Languages</a><a href="#top">Back to top</a></footer>
+<script>
+(function(){
+  function openTarget(){
+    var id = location.hash && location.hash.slice(1);
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') el.open = true;
+  }
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
+})();
+</script>
 </body>
 </html>
